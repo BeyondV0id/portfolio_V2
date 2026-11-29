@@ -6,6 +6,8 @@ import { ShieldKeyholeIcon } from "@solar-icons/react/linear/shield-keyhole";
 import Image from "next/image";
 import Link from "next/link";
 
+import { PortfolioMark } from "@/components/ui/portfolio-mark";
+
 import type { Project } from "../../types/projects";
 
 const projectSymbols = {
@@ -19,10 +21,7 @@ export function ProjectMark({ project }: { project: Project }) {
   const Icon = project.symbol ? projectSymbols[project.symbol] : CodeSquareIcon;
 
   return (
-    <span
-      aria-hidden
-      className="grid size-9 shrink-0 place-items-center rounded-lg bg-surface text-foreground dark:bg-background"
-    >
+    <PortfolioMark>
       {project.icon ? (
         <Image
           src={project.icon}
@@ -34,7 +33,7 @@ export function ProjectMark({ project }: { project: Project }) {
       ) : (
         <Icon className="size-[18px]" />
       )}
-    </span>
+    </PortfolioMark>
   );
 }
 

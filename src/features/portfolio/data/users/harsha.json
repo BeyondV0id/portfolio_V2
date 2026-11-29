@@ -509,18 +509,6 @@
       "theme": true
     },
     {
-      "key": "clerk",
-      "title": "Clerk",
-      "icon": "Clerk_light.svg",
-      "darkIcon": "Clerk_dark.svg",
-      "categories": [
-        "Auth Services",
-        "Service",
-        "Authentication"
-      ],
-      "theme": true
-    },
-    {
       "key": "jwt",
       "title": "JWT",
       "icon": "jwt.svg",
@@ -648,15 +636,6 @@
       ]
     },
     {
-      "key": "bun",
-      "title": "Bun",
-      "icon": "bun.svg",
-      "categories": [
-        "Development Tools",
-        "Runtime"
-      ]
-    },
-    {
       "key": "vite",
       "title": "Vite",
       "icon": "vite.svg",
@@ -699,6 +678,15 @@
       ]
     },
     {
+      "key": "paper",
+      "title": "Paper",
+      "href": "https://paper.design/",
+      "icon": "paper.png",
+      "categories": [
+        "Design Tool"
+      ]
+    },
+    {
       "key": "n8n",
       "title": "n8n",
       "icon": "n8n.svg",
@@ -720,14 +708,6 @@
       "icon": "obsidian.svg",
       "categories": [
         "Productivity"
-      ]
-    },
-    {
-      "key": "dotenv",
-      "title": "Dotenv",
-      "icon": "dotenv.svg",
-      "categories": [
-        "Library"
       ]
     },
     {

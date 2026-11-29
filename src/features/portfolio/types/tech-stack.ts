@@ -12,6 +12,7 @@ export type TechStack = {
   key: string;
   /** Display name of the technology. */
   title: string;
+  href?: string;
   /** Category tags used for grouping/filtering. */
   categories: string[];
   icon: string;

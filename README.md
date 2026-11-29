@@ -2,6 +2,12 @@
 
 Portfolio revamp.
 
+## Site insights
+
+The homepage reads production traffic from the Vercel Web Analytics API. Set `VERCEL_ANALYTICS_TOKEN` and `VERCEL_ANALYTICS_PROJECT_ID` in the deployment's server environment. For a team-owned project, also set `VERCEL_ANALYTICS_TEAM_ID`. See the [Vercel Web Analytics API setup guide](https://vercel.com/docs/analytics/web-analytics-api#prerequisites).
+
+The chart covers the last 14 complete UTC days. The percentage changes compare those totals with the previous 14 days. Today's views are shown separately. The site refreshes the data every 15 minutes.
+
 ## Credits
 
 GitHub activity and blog Rail TOC components by [Rare UI](https://rareui.com).

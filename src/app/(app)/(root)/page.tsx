@@ -1,13 +1,16 @@
 import dayjs from "dayjs";
+import { Suspense } from "react";
 import type { ProfilePage as PageSchema, WithContext } from "schema-dts";
 
 import { RecentBlogs } from "@/features/blog/components/recent-blogs";
 import { AboutSite } from "@/features/portfolio/components/about-site";
 import { Experiences } from "@/features/portfolio/components/experiences";
 import { Hero } from "@/features/portfolio/components/hero";
+import { Insights } from "@/features/portfolio/components/insights";
 import { Projects } from "@/features/portfolio/components/projects";
 import { TeckStack } from "@/features/portfolio/components/teck-stack";
 import { USER } from "@/features/portfolio/data";
+import { getVercelAnalytics } from "@/features/portfolio/data/vercel-analytics";
 
 export default function Page() {
   return (
@@ -27,11 +30,18 @@ export default function Page() {
         <TeckStack />
         <Experiences />
         <RecentBlogs />
+        <Suspense fallback={null}>
+          <SiteInsights />
+        </Suspense>
       </div>
 
       <AboutSite />
     </>
   );
+}
+
+async function SiteInsights() {
+  return <Insights data={await getVercelAnalytics()} />;
 }
 
 function getPageJsonLd(): WithContext<PageSchema> {
