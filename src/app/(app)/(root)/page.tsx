@@ -6,7 +6,7 @@ import { RecentBlogs } from "@/features/blog/components/recent-blogs";
 import { AboutSite } from "@/features/portfolio/components/about-site";
 import { Experiences } from "@/features/portfolio/components/experiences";
 import { Hero } from "@/features/portfolio/components/hero";
-import { Insights } from "@/features/portfolio/components/insights";
+import { Metrics01 } from "@/features/portfolio/components/metrics-01";
 import { Projects } from "@/features/portfolio/components/projects";
 import { TeckStack } from "@/features/portfolio/components/teck-stack";
 import { USER } from "@/features/portfolio/data";
@@ -41,7 +41,7 @@ export default function Page() {
 }
 
 async function SiteInsights() {
-  return <Insights data={await getVercelAnalytics()} />;
+  return <Metrics01 data={await getVercelAnalytics()} />;
 }
 
 function getPageJsonLd(): WithContext<PageSchema> {

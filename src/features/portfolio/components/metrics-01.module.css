@@ -1,0 +1,19 @@
+.metrics {
+  --chart-background: var(--background);
+  --chart-foreground: var(--foreground);
+  --chart-foreground-muted: var(--muted-foreground);
+  --chart-line-primary: oklch(0.32 0 none);
+  --chart-line-secondary: oklch(0.41 0 none);
+  --chart-grid: color-mix(in oklab, var(--border) 64%, var(--background));
+  --chart-crosshair: var(--muted-foreground);
+  --chart-tooltip-background: var(--popover);
+  --chart-tooltip-foreground: var(--popover-foreground);
+  --chart-tooltip-muted: var(--muted-foreground);
+  --chart-indicator-color: var(--foreground);
+  --chart-indicator-secondary-color: var(--background);
+}
+
+:global(.dark) .metrics {
+  --chart-line-primary: oklch(1 0 none);
+  --chart-line-secondary: oklch(0.73 0 none);
+}

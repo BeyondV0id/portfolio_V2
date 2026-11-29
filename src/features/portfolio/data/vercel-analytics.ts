@@ -2,7 +2,7 @@ import "server-only";
 
 import { z } from "zod";
 
-import type { InsightsData } from "../components/insights";
+import type { InsightsData } from "../components/metrics-01";
 
 const countsSchema = z.object({
   pageviews: z.number().int().nonnegative(),
